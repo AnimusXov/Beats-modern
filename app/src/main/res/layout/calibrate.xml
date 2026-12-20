@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:padding="16dp">
+	<TextView
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="@string/Port_delay_help"
+		android:textSize="16sp" />
+	<TextView
+		android:id="@+id/delay_tap"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:layout_marginTop="16dp"
+		android:layout_marginBottom="16dp"
+		android:background="@drawable/tap_area"
+		android:clickable="true"
+		android:focusable="true"
+		android:soundEffectsEnabled="false"
+		android:gravity="center"
+		android:textColor="#FFFFFFFF"
+		android:textStyle="bold"
+		android:textSize="26sp" />
+	<TextView
+		android:id="@+id/delay_status"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:minLines="3"
+		android:textSize="16sp" />
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal">
+		<Button
+			android:id="@+id/delay_reset"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:text="@string/Port_delay_reset" />
+		<Button
+			android:id="@+id/delay_save"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:text="@string/Port_delay_save" />
+	</LinearLayout>
+</LinearLayout>

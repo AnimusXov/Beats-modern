@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- Strings added by the modern Android port -->
+	<string name="Port_import_ask">"Song packs (.zip, .smzip, .osz) are installed into Beats\' own Songs folder.\n\nPick a pack you already downloaded to this phone, or open the BeatsPortable download page in your browser."</string>
+	<string name="Port_import_pick">"Pick file"</string>
+	<string name="Port_import_website">"Website"</string>
+	<string name="Port_import_copying">"Copying "</string>
+	<string name="Port_import_no_picker">"No file picker app was found on this device."</string>
+</resources>

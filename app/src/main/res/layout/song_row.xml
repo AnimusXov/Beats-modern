@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="horizontal"
+	android:gravity="center_vertical"
+	android:paddingLeft="12dp"
+	android:paddingRight="12dp"
+	android:paddingTop="8dp"
+	android:paddingBottom="8dp">
+	<ImageView
+		android:id="@+id/song_image"
+		android:layout_width="104dp"
+		android:layout_height="60dp"
+		android:background="#FF202020"
+		android:importantForAccessibility="no" />
+	<LinearLayout
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_weight="1"
+		android:layout_marginLeft="12dp"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/song_title"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:singleLine="true"
+			android:ellipsize="end"
+			android:textStyle="bold"
+			android:textColor="#FFFFFFFF"
+			android:textSize="17sp" />
+		<TextView
+			android:id="@+id/song_artist"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:singleLine="true"
+			android:ellipsize="end"
+			android:textColor="#FFB8B8B8"
+			android:textSize="14sp" />
+		<TextView
+			android:id="@+id/song_score"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:singleLine="true"
+			android:ellipsize="end"
+			android:textColor="#FFFFBE00"
+			android:textSize="14sp" />
+	</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:installLocation="auto">
+	<uses-permission android:name="android.permission.INTERNET"/> <!-- Song pack downloads -->
+	<uses-permission android:name="android.permission.VIBRATE"/> <!-- Game -->
+	<!-- No storage permission: Beats keeps its files in its own app folder (Android/data/com.beatsportable.beats/files/Beats) -->
+	<application
+		android:enabled="true"
+		android:allowBackup="true"
+		android:hardwareAccelerated="true"
+		android:usesCleartextTraffic="true"
+		android:icon="@drawable/icon"
+		android:label="@string/App_name"
+		android:description="@string/App_description"
+		android:theme="@style/Theme.Beats">
+		<activity
+			android:name=".MenuHome"
+			android:exported="true">
+			<intent-filter>
+				<action	android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+		</activity>
+		<activity
+			android:name=".ToolsDownloader"
+			android:exported="true"
+			android:configChanges="orientation|keyboardHidden|screenSize">
+			<!--
+				Most websites report .smzip files as of MIME type application/octet-stream
+				so the only real way to handle them would be to directly download the files
+				within Beats, then proceed to installing them.
+			 -->
+			<intent-filter>
+				<action android:name="android.intent.action.VIEW"/>
+				<category android:name="android.intent.category.DEFAULT" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<data android:scheme="http" />
+				<data android:scheme="https" />
+				<data android:host="*" />
+				<data android:pathPattern=".*\\.smzip" />
+			</intent-filter>
+		</activity>
+		<activity
+			android:name=".ToolsUnzipperActivity"
+			android:exported="true"
+			android:configChanges="orientation|keyboardHidden|screenSize">
+			<!-- "Open with Beats" for song packs handed over by browsers and file managers -->
+			<intent-filter>
+				<action android:name="android.intent.action.VIEW"/>
+				<category android:name="android.intent.category.DEFAULT" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<data android:scheme="content" />
+				<data android:scheme="file" />
+				<data android:mimeType="application/zip" />
+				<data android:mimeType="application/x-zip-compressed" />
+				<data android:mimeType="application/octet-stream" />
+			</intent-filter>
+		</activity>
+		<activity
+			android:name=".MenuCredits"
+			android:exported="false">
+			<intent-filter>
+				<category android:name="android.intent.category.DEFAULT" />
+				<action android:name=".MenuCredits" />
+			</intent-filter>
+		</activity>
+		<activity
+			android:name=".MenuFileChooser"
+			android:exported="false"
+			android:configChanges="orientation|keyboardHidden|screenSize"/>
+		<activity
+			android:name=".MenuSongList"
+			android:exported="false"
+			android:windowSoftInputMode="stateHidden|adjustResize"
+			android:configChanges="orientation|keyboardHidden|screenSize"/>
+		<activity
+			android:name=".MenuCalibrate"
+			android:exported="false"
+			android:configChanges="orientation|keyboardHidden|screenSize"/>
+		<activity
+			android:name=".MenuSettings"
+			android:exported="false"/>
+		<activity
+			android:name=".GUIGame"
+			android:exported="false"
+			android:theme="@style/Theme.NoBackground"
+			android:configChanges="orientation|keyboardHidden|screenSize"
+			/>
+	</application>
+</manifest>

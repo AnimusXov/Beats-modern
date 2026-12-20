@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Strings added by the modern port -->
+  <string name="Port_pause_title">paused</string>
+  <string name="Port_pause_resume">resume</string>
+  <string name="Port_pause_restart">restart</string>
+  <string name="Port_pause_quit">quit</string>
+  <string name="Port_songs_title">Songs</string>
+  <string name="Port_songs_search">Search %1$d songs</string>
+  <string name="Port_songs_search_empty">Search songs</string>
+  <string name="Port_songs_folders">Folders</string>
+  <string name="Port_songs_loading">Looking for songs…</string>
+  <string name="Port_songs_none">No songs yet. Use \"download songs\" in the main menu to add a song pack.</string>
+  <string name="Port_songs_no_match">No songs match your search.</string>
+  <string name="Port_songs_no_score">no score yet</string>
+  <string name="Port_songs_best">best %1$,d</string>
+  <string name="Port_delay_title">Sound Delay</string>
+  <string name="Port_delay_desc">Tap along to a beat to set Music Offset. Useful with Bluetooth headphones</string>
+  <string name="Port_delay_help">You will hear a steady click. Tap the box in time with it. Use the same speaker or headphones you play with, and do this again when you change them.</string>
+  <string name="Port_delay_start">Start</string>
+  <string name="Port_delay_tap">Tap on every click</string>
+  <string name="Port_delay_again">Try again</string>
+  <string name="Port_delay_save">Save</string>
+  <string name="Port_delay_reset">Reset to 0</string>
+  <string name="Port_delay_current">Music Offset is now %1$d ms.</string>
+  <string name="Port_delay_progress">%1$d of %2$d taps</string>
+  <string name="Port_delay_result">Your taps came %1$d ms after the clicks.\nSave sets Music Offset to %2$d ms (now %3$d ms).</string>
+  <string name="Port_delay_uneven">Your taps were uneven, so it is best to try again.\nThey came about %1$d ms after the clicks. Save sets Music Offset to %2$d ms (now %3$d ms).</string>
+  <string name="Port_delay_too_few">Not enough taps. Press Start to try again.</string>
+  <string name="Port_delay_volume">The media volume is off. Turn it up, then press Start.</string>
+  <string name="Port_delay_saved">Music Offset set to %1$d ms</string>
+  <string name="preciseMusic">preciseMusic</string>
+  <string name="preciseMusicDefault">1</string>
+  <string name="preciseMusicTitle">Precise Music Player</string>
+  <string name="preciseMusicDesc">Turn off to use the original music player, if music stutters or won\'t play</string>
+</resources>
