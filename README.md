@@ -24,6 +24,13 @@ latency by ear, other phones, 120/144 Hz screens, Android versions other than
 Gameplay code (chart parsing, timing windows, scoring, note logic) is the
 original, unchanged.
 
+## Download
+
+Get the APK from the
+[latest release](https://github.com/AnimusXov/Beats-modern/releases/latest) and
+open it on the phone (Android 5 or newer). If the original Beats is installed,
+uninstall it first.
+
 ## Build
 
 Either:
